@@ -13,7 +13,7 @@ I ran a full Wordfence scan once the final configuration was live. It flagged pe
 
 <div class="shots single">
   <figure class="shot">
-    <a href="assets/wordfence-scan.png" target="_blank" rel="noopener"><img src="assets/wordfence-scan.png" alt="Wordfence scan complete: 0 results found"></a>
+    <a href="2026-11/assets/wordfence-scan.png" target="_blank" rel="noopener"><img src="2026-11/assets/wordfence-scan.png" alt="Wordfence scan complete: 0 results found"></a>
     <figcaption><b>Wordfence → Scan</b> Nov 25 · 0 results · 23,341 files, 26 themes and plugins, 4 users and 20,095 URLs checked.</figcaption>
   </figure>
 </div>

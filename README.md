@@ -1,5 +1,5 @@
-# Pizza Delight — Web Maintenance Report (November 2026)
+# Pizza Delight — Web Maintenance Reports
 
-Web maintenance report for [pizzadelight.com](https://www.pizzadelight.com), prepared by the Hook + Ladder Web Team. It documents the maintenance cycle carried out on the site: front-end performance, Hummingbird Pro configuration, security scan and the related technical log.
+Monthly web maintenance reports for [pizzadelight.com](https://www.pizzadelight.com), prepared by the Hook + Ladder Web Team. Each edition documents one maintenance cycle: updates, front-end performance, Hummingbird Pro configuration and, when run, the security scan, plus the related technical log. Editions are listed as tabs in the report header, latest first.
 
-**View the report:** https://hookladder.github.io/pzd-maintenance-report-2026-11/
+**View the reports:** https://hookladder.github.io/pzd-maintenance-report-2026-11/

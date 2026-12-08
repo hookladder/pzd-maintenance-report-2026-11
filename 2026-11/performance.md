@@ -18,11 +18,11 @@ Chrome's field data reflects what actual visitors experience over the last 28 da
 
 <div class="shots">
   <figure class="shot">
-    <a href="assets/crux-origin-mobile.png" target="_blank" rel="noopener"><img src="assets/crux-origin-mobile.png" alt="CrUX mobile, whole site: Core Web Vitals passed"></a>
+    <a href="2026-11/assets/crux-origin-mobile.png" target="_blank" rel="noopener"><img src="2026-11/assets/crux-origin-mobile.png" alt="CrUX mobile, whole site: Core Web Vitals passed"></a>
     <figcaption><b>Whole site · mobile</b> Core Web Vitals passed · LCP 1.1 s · INP 78 ms · CLS 0</figcaption>
   </figure>
   <figure class="shot">
-    <a href="assets/crux-home-desktop-before.png" target="_blank" rel="noopener"><img src="assets/crux-home-desktop-before.png" alt="CrUX home desktop baseline"></a>
+    <a href="2026-11/assets/crux-home-desktop-before.png" target="_blank" rel="noopener"><img src="2026-11/assets/crux-home-desktop-before.png" alt="CrUX home desktop baseline"></a>
     <figcaption><b>Home · desktop</b> Baseline before the fixes · CLS 0.64</figcaption>
   </figure>
 </div>
@@ -44,15 +44,15 @@ Scores are **Performance / Accessibility / Best Practices / SEO**.
 
 <div class="shots">
   <figure class="shot">
-    <a href="assets/pagespeed-offers-desktop.png" target="_blank" rel="noopener"><img src="assets/pagespeed-offers-desktop.png" alt="PageSpeed offers desktop: 99"></a>
+    <a href="2026-11/assets/pagespeed-offers-desktop.png" target="_blank" rel="noopener"><img src="2026-11/assets/pagespeed-offers-desktop.png" alt="PageSpeed offers desktop: 99"></a>
     <figcaption><b>Offers · desktop</b> 99 · LCP 0.9 s · TBT 0 ms · CLS 0</figcaption>
   </figure>
   <figure class="shot">
-    <a href="assets/pagespeed-menu-desktop.png" target="_blank" rel="noopener"><img src="assets/pagespeed-menu-desktop.png" alt="PageSpeed menu desktop: 99"></a>
+    <a href="2026-11/assets/pagespeed-menu-desktop.png" target="_blank" rel="noopener"><img src="2026-11/assets/pagespeed-menu-desktop.png" alt="PageSpeed menu desktop: 99"></a>
     <figcaption><b>Menu · desktop</b> 99 · LCP 0.8 s · FCP 0.6 s</figcaption>
   </figure>
   <figure class="shot">
-    <a href="assets/pagespeed-home-desktop.png" target="_blank" rel="noopener"><img src="assets/pagespeed-home-desktop.png" alt="PageSpeed home desktop: 91"></a>
+    <a href="2026-11/assets/pagespeed-home-desktop.png" target="_blank" rel="noopener"><img src="2026-11/assets/pagespeed-home-desktop.png" alt="PageSpeed home desktop: 91"></a>
     <figcaption><b>Home · desktop</b> 91 · FCP 0.7 s · CLS 0</figcaption>
   </figure>
 </div>
@@ -61,7 +61,7 @@ Desktop sits at **91–99** on every template. The mobile lab score reflects a d
 
 <div class="shots single">
   <figure class="shot">
-    <a href="assets/home-mobile-live.jpg" target="_blank" rel="noopener"><img src="assets/home-mobile-live.jpg" alt="Home page on mobile, hero fully rendered" style="max-width:320px"></a>
+    <a href="2026-11/assets/home-mobile-live.jpg" target="_blank" rel="noopener"><img src="2026-11/assets/home-mobile-live.jpg" alt="Home page on mobile, hero fully rendered" style="max-width:320px"></a>
     <figcaption><b>Home · mobile, live</b> Hero slideshow and headline rendered for a first-time visitor</figcaption>
   </figure>
 </div>
@@ -70,11 +70,11 @@ Desktop sits at **91–99** on every template. The mobile lab score reflects a d
 
 <div class="shots">
   <figure class="shot">
-    <a href="assets/gtmetrix-before.png" target="_blank" rel="noopener"><img src="assets/gtmetrix-before.png" alt="GTmetrix before: grade C, 64% performance, CLS 0.93"></a>
+    <a href="2026-11/assets/gtmetrix-before.png" target="_blank" rel="noopener"><img src="2026-11/assets/gtmetrix-before.png" alt="GTmetrix before: grade C, 64% performance, CLS 0.93"></a>
     <figcaption><b>Before</b> Oct 31 · Grade C · 64% · CLS 0.93</figcaption>
   </figure>
   <figure class="shot">
-    <a href="assets/gtmetrix-after.png" target="_blank" rel="noopener"><img src="assets/gtmetrix-after.png" alt="GTmetrix after: grade B, 75% performance, 89% structure, CLS 0"></a>
+    <a href="2026-11/assets/gtmetrix-after.png" target="_blank" rel="noopener"><img src="2026-11/assets/gtmetrix-after.png" alt="GTmetrix after: grade B, 75% performance, 89% structure, CLS 0"></a>
     <figcaption><b>After</b> Nov 25 · Grade B · 89% structure · CLS 0</figcaption>
   </figure>
 </div>

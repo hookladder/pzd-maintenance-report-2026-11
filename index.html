@@ -2,9 +2,9 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Pizza Delight × Hook + Ladder — Web Maintenance Report · November 2026</title>
+  <title>Pizza Delight × Hook + Ladder — Web Maintenance Reports</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Web maintenance report for pizzadelight.com: SEO redirects, performance, security and Hummingbird findings.">
+  <meta name="description" content="Monthly web maintenance reports for pizzadelight.com: updates, performance, security and Hummingbird configuration.">
   <link rel="icon" href="assets/pizza-delight-logo.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -45,6 +45,10 @@
     .report-title { border-left: 1px solid var(--hl-line); padding-left: 18px; min-width: 0; }
     .report-title strong { display: block; font-family: var(--heading-font-family); font-size: 1.32rem; color: var(--hl-black); line-height: 1.05; white-space: nowrap; }
     .report-title span { display: block; font-size: .74rem; color: var(--hl-muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .report-tabs { margin-left: auto; display: flex; gap: 6px; flex-shrink: 0; }
+    .report-tabs a { font-family: var(--heading-font-family); text-transform: uppercase; letter-spacing: .6px; font-size: .9rem; padding: 5px 12px; border: 1px solid var(--hl-black); color: var(--hl-black); text-decoration: none; white-space: nowrap; }
+    .report-tabs a:hover { border-color: var(--hl-red); color: var(--hl-red); }
+    .report-tabs a.active { background: var(--hl-black); border-color: var(--hl-black); color: #fff; }
     .report-meta { margin-left: auto; display: flex; gap: 8px; flex-shrink: 0; }
     .report-meta span { font-family: var(--heading-font-family); text-transform: uppercase; letter-spacing: .6px; font-size: .86rem; padding: 4px 10px; border: 1px solid var(--hl-black); color: var(--hl-black); }
     .report-meta span.solid { background: var(--hl-black); color: #fff; }
@@ -150,6 +154,7 @@
       .report-title { padding-left: 10px; }
       .report-title strong { font-size: 1.05rem; }
       .report-title span, .report-meta { display: none; }
+      .report-tabs a { font-size: .78rem; padding: 4px 8px; }
       /* Let the docsify theme drive the off-canvas sidebar; only align it with the header. */
       .sidebar { width: 300px; }
       .content { left: 0; padding-top: var(--header-h); }
@@ -184,15 +189,28 @@
     </a>
     <div class="report-title">
       <strong>Web Maintenance Report</strong>
-      <span>pizzadelight.com · SEO, performance & security</span>
+      <span>pizzadelight.com · monthly maintenance cycles</span>
     </div>
+    <nav class="report-tabs" aria-label="Report editions">
+      <a href="#/2026-12/" data-edition="2026-12">Dec 2026</a>
+      <a href="#/2026-11/" data-edition="2026-11">Nov 2026</a>
+    </nav>
   </header>
   <div id="app">Loading report…</div>
   <script>
+    // Links shared before editions moved into dated folders point at the November pages.
+    function redirectLegacy() {
+      var m = location.hash.match(/^#\/(summary|performance|security|optimizations|hummingbird|seo)$/);
+      if (m) location.replace('#/2026-11/' + (m[1] === 'summary' ? '' : m[1]));
+    }
+    redirectLegacy();
+    window.addEventListener('hashchange', redirectLegacy);
     window.$docsify = {
       name: 'Web Maintenance Report',
       nameLink: '#/',
-      homepage: 'summary.md',
+      // Latest edition first; each edition lives in its own dated folder with its own sidebar.
+      homepage: '2026-12/README.md',
+      alias: { '/_sidebar.md': '/2026-12/_sidebar.md' },
       loadSidebar: true,
       subMaxLevel: 2,
       maxLevel: 3,
@@ -205,6 +223,9 @@
         // On phones, close the off-canvas sidebar after each navigation.
         hook.doneEach(function () {
           if (window.innerWidth <= 768) document.body.classList.remove('close');
+          var tabs = document.querySelectorAll('.report-tabs a');
+          var current = (location.hash.match(/^#\/(\d{4}-\d{2})\//) || [])[1] || tabs[0].dataset.edition;
+          tabs.forEach(function (a) { a.classList.toggle('active', a.dataset.edition === current); });
         });
       }]
     };
