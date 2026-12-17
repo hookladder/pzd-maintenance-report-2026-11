@@ -1,4 +1,4 @@
-- **Report · December 2026**
+- **Report · December 8, 2026**
   - [Summary](2026-12/)
   - [Performance scores](2026-12/performance.md)
 

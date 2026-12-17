@@ -1,6 +1,6 @@
 <p class="eyebrow">Pizza Delight × Hook + Ladder · Web Team</p>
 
-# Web Maintenance Report — November 2026
+# Web Maintenance Report — November 25, 2026
 
 <div class="band">
   <div><b>Property</b><span>www.pizzadelight.com</span></div>

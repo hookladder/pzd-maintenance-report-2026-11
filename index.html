@@ -174,6 +174,12 @@
       .shots { grid-template-columns: 1fr; }
       figure.shot.narrow { max-width: 240px; margin: 0 auto; }
     }
+    @media (max-width: 480px) {
+      /* Keep the client logo and the edition tabs; the H+L mark returns on wider screens. */
+      .brand .x, .hl-mark { display: none; }
+      .report-tabs { gap: 4px; }
+      .report-tabs a { padding: 4px 6px; }
+    }
     @media (max-width: 420px) {
       .report-title { display: none; }
       .cards, .band { grid-template-columns: 1fr; }
@@ -192,8 +198,9 @@
       <span>pizzadelight.com · monthly maintenance cycles</span>
     </div>
     <nav class="report-tabs" aria-label="Report editions">
-      <a href="#/2026-12/" data-edition="2026-12">Dec 2026</a>
-      <a href="#/2026-11/" data-edition="2026-11">Nov 2026</a>
+      <a href="#/2026-12-17/" data-edition="2026-12-17">Dec 17</a>
+      <a href="#/2026-12/" data-edition="2026-12">Dec 8</a>
+      <a href="#/2026-11/" data-edition="2026-11">Nov 25</a>
     </nav>
   </header>
   <div id="app">Loading report…</div>
@@ -209,8 +216,8 @@
       name: 'Web Maintenance Report',
       nameLink: '#/',
       // Latest edition first; each edition lives in its own dated folder with its own sidebar.
-      homepage: '2026-12/README.md',
-      alias: { '/_sidebar.md': '/2026-12/_sidebar.md' },
+      homepage: '2026-12-17/README.md',
+      alias: { '/_sidebar.md': '/2026-12-17/_sidebar.md' },
       loadSidebar: true,
       subMaxLevel: 2,
       maxLevel: 3,
@@ -224,7 +231,7 @@
         hook.doneEach(function () {
           if (window.innerWidth <= 768) document.body.classList.remove('close');
           var tabs = document.querySelectorAll('.report-tabs a');
-          var current = (location.hash.match(/^#\/(\d{4}-\d{2})\//) || [])[1] || tabs[0].dataset.edition;
+          var current = (location.hash.match(/^#\/(\d{4}-\d{2}(?:-\d{2})?)\//) || [])[1] || tabs[0].dataset.edition;
           tabs.forEach(function (a) { a.classList.toggle('active', a.dataset.edition === current); });
         });
       }]

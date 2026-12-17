@@ -1,4 +1,4 @@
-- **Report · November 2026**
+- **Report · November 25, 2026**
   - [Summary](2026-11/)
   - [Performance scores](2026-11/performance.md)
   - [Security scan](2026-11/security.md)
